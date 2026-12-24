@@ -1,0 +1,21 @@
+# Telegram Bot
+aiogram
+
+# Database
+sqlalchemy
+asyncpg
+alembic
+
+# Browser Automation
+playwright
+
+# HTTP Client
+httpx
+
+# Configuration & Validation
+pydantic-settings
+python-dotenv
+
+# Testing
+pytest
+pytest-asyncio
