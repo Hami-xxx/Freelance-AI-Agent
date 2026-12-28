@@ -235,6 +235,7 @@ async def build_recommended_projects_page(page: int):
             project_ids=project_ids,
             current_page=page,
             total_pages=total_pages,
+            list_type="recommended"
         )
 
         return text, keyboard
